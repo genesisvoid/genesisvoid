@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/genesisvoid/genesisvoid/main/banner.png" width="220" />
+  <img src="<p align="center">
+  <img src="banner.jpeg" width="220" />
+</p> width="220" />
 </p>
 
 <h1 align="center">Hey, I'm Genesis 👋</h1>
