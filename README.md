@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner2.jpeg" width="400" />
+ <img src="banner2.jpeg" width="100%" />
 </p>
 
 <h1 align="center">Hey, I'm Genesis 👋</h1>
