@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/genesisvoid/genesisvoid/main/banner.png" width="220" />
+</p>
+
 <h1 align="center">Hey, I'm Genesis 👋</h1>
 
 <h3 align="center">Growing Developer • Problem Solver • Project Builder</h3>
