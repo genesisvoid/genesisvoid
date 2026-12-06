@@ -1,5 +1,5 @@
 <p align="center">
- <img src="banner2.jpeg" width="100%" />
+  <img src="banner2.jpeg" width="100%" />
 </p>
 
 <h1 align="center">Hey, I'm Genesis 👋</h1>
@@ -12,10 +12,10 @@
 
 <p align="center">
   <a href="https://github.com/genesisvoid">
-    <img src="https://img.shields.io/badge/GitHub-genesisvoid-39FF14?style=for-the-badge&logo=github&logoColor=black&labelColor=0D1117" />
+    <img src="https://img.shields.io/badge/GitHub-genesisvoid-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://leetcode.com/u/JayantRao18/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-39FF14?style=for-the-badge&logo=leetcode&logoColor=black&labelColor=0D1117" />
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
 </p>
 
@@ -39,51 +39,46 @@ I believe in learning through implementation rather than just collecting technol
 
 ## `tech_stack`
 
-**Currently working with**
+<p align="center"><b>Currently working with</b></p>
 
-<p>
-  <img src="https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=cplusplus&logoColor=39FF14" />
-  <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=39FF14" />
-  <img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=mysql&logoColor=39FF14" />
-  <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=39FF14" />
-  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=39FF14" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,py,mysql,git,github,vscode&theme=dark" />
 </p>
 
-**Currently exploring**
+<p align="center"><b>Currently exploring</b></p>
 
-<p>
-  <img src="https://img.shields.io/badge/Data_Structures_%26_Algorithms-0D1117?style=flat-square&logo=thealgorithms&logoColor=39FF14" />
-  <img src="https://img.shields.io/badge/Backend_Development-0D1117?style=flat-square&logo=serverfault&logoColor=39FF14" />
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-0D1117?style=flat-square&logo=googlecolab&logoColor=39FF14" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,tensorflow,pytorch&theme=dark" />
 </p>
 
 ---
 
 ## `repositories`
 
-A few of my current repositories and experiments:
+<p align="center">A few of my current repositories and experiments</p>
 
-| Repository        | Explore                                                              |
-| ----------------- | -------------------------------------------------------------------- |
-| Space-API-UI      | [View repository](https://github.com/genesisvoid/Space-API-UI)       |
-| Anime-zone        | [View repository](https://github.com/genesisvoid/Anime-zone)         |
-| Movie-mania       | [View repository](https://github.com/genesisvoid/Movie-mania)        |
-| Anime-ocean       | [View repository](https://github.com/genesisvoid/Anime-ocean)        |
-| anime-review-site | [View repository](https://github.com/genesisvoid/anime-review-site) |
+<div align="center">
 
-I'm working towards building more substantial projects that demonstrate problem-solving, software design and practical engineering skills.
+| Project | Link |
+| :--- | :---: |
+| **Space-API-UI** | [![Repo](https://img.shields.io/badge/View-Repository-181717?style=flat-square&logo=github)](https://github.com/genesisvoid/Space-API-UI) |
+| **Anime-zone** | [![Repo](https://img.shields.io/badge/View-Repository-181717?style=flat-square&logo=github)](https://github.com/genesisvoid/Anime-zone) |
+| **Movie-mania** | [![Repo](https://img.shields.io/badge/View-Repository-181717?style=flat-square&logo=github)](https://github.com/genesisvoid/Movie-mania) |
+| **Anime-ocean** | [![Repo](https://img.shields.io/badge/View-Repository-181717?style=flat-square&logo=github)](https://github.com/genesisvoid/Anime-ocean) |
+| **anime-review-site** | [![Repo](https://img.shields.io/badge/View-Repository-181717?style=flat-square&logo=github)](https://github.com/genesisvoid/anime-review-site) |
+
+</div>
+
+<p align="center">
+  <i>Working towards more substantial projects that show problem-solving, software design and practical engineering skills.</i>
+</p>
 
 ---
 
 ## `github_stats`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=genesisvoid&show_icons=true&hide_border=true&bg_color=0D1117&title_color=39FF14&icon_color=39FF14&text_color=C9D1D9&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=genesisvoid&layout=compact&hide_border=true&bg_color=0D1117&title_color=39FF14&text_color=C9D1D9" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=genesisvoid&theme=dark&hide_border=true&background=0D1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14" />
+  <img src="https://streak-stats.demolab.com?user=genesisvoid&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -103,7 +98,4 @@ I'm working towards building more substantial projects that demonstrate problem-
   <br/>
   <br/>
   <i>Stay curious. Keep building. Never stop evolving.</i>
-  <br/>
-  <br/>
-  <img src="https://img.shields.io/badge/GENESISVOID-39FF14?style=for-the-badge&labelColor=0D1117" />
 </p>
